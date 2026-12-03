@@ -1,0 +1,1 @@
+# are-kubernetes-certifications-worth-it-for-beginners-in-2027
